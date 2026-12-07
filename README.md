@@ -18,7 +18,7 @@ To design and implement an **Automatic Street Lighting System using STM32 Nucleo
 
 ---
 
-## Theory
+##  Theory
 
 An **Automatic Street Lighting System** automatically controls a streetlight based on the surrounding light intensity.
 
